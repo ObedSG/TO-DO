@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="../FRONT/front.esproj">
+    <Build />
+    <Deploy />
+  </Project>
+  <Project Path="TO_DO_LIST.csproj" />
+</Solution>

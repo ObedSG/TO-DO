@@ -1,0 +1,301 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\obeds\\OneDrive\\Desktop\\.Net\\TO_DO_LIST\\TO_DO_LIST\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{0491D180-B20D-D247-347A-274D75949A01}|..\\FRONT\\front.esproj|c:\\users\\obeds\\onedrive\\desktop\\.net\\to_do_list\\front\\front\\src\\app.1.jsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0491D180-B20D-D247-347A-274D75949A01}|..\\FRONT\\front.esproj|c:\\users\\obeds\\onedrive\\desktop\\.net\\to_do_list\\front\\front\\src\\api.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0491D180-B20D-D247-347A-274D75949A01}|..\\FRONT\\front.esproj|c:\\users\\obeds\\onedrive\\desktop\\.net\\to_do_list\\front\\front\\src\\app.jsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0491D180-B20D-D247-347A-274D75949A01}|..\\FRONT\\front.esproj|c:\\users\\obeds\\onedrive\\desktop\\.net\\to_do_list\\front\\front\\src\\main.jsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0491D180-B20D-D247-347A-274D75949A01}|..\\FRONT\\front.esproj|c:\\users\\obeds\\onedrive\\desktop\\.net\\to_do_list\\front\\front\\index.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0491D180-B20D-D247-347A-274D75949A01}|..\\FRONT\\front.esproj|c:\\users\\obeds\\onedrive\\desktop\\.net\\to_do_list\\front\\front.esproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{07DFA47A-01A0-2195-3975-236C81078583}|TO_DO_LIST.csproj|c:\\users\\obeds\\onedrive\\desktop\\.net\\to_do_list\\to_do_list\\models\\todoitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{07DFA47A-01A0-2195-3975-236C81078583}|TO_DO_LIST.csproj|solutionrelative:models\\todoitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{07DFA47A-01A0-2195-3975-236C81078583}|TO_DO_LIST.csproj|c:\\users\\obeds\\onedrive\\desktop\\.net\\to_do_list\\to_do_list\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{07DFA47A-01A0-2195-3975-236C81078583}|TO_DO_LIST.csproj|solutionrelative:appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{07DFA47A-01A0-2195-3975-236C81078583}|TO_DO_LIST.csproj|c:\\users\\obeds\\onedrive\\desktop\\.net\\to_do_list\\to_do_list\\controllers\\todocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{07DFA47A-01A0-2195-3975-236C81078583}|TO_DO_LIST.csproj|solutionrelative:controllers\\todocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{07DFA47A-01A0-2195-3975-236C81078583}|TO_DO_LIST.csproj|c:\\users\\obeds\\onedrive\\desktop\\.net\\to_do_list\\to_do_list\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{07DFA47A-01A0-2195-3975-236C81078583}|TO_DO_LIST.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{07DFA47A-01A0-2195-3975-236C81078583}|TO_DO_LIST.csproj|c:\\users\\obeds\\onedrive\\desktop\\.net\\to_do_list\\to_do_list\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{07DFA47A-01A0-2195-3975-236C81078583}|TO_DO_LIST.csproj|solutionrelative:data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{07DFA47A-01A0-2195-3975-236C81078583}|TO_DO_LIST.csproj|c:\\users\\obeds\\onedrive\\desktop\\.net\\to_do_list\\to_do_list\\dtos\\createtododto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{07DFA47A-01A0-2195-3975-236C81078583}|TO_DO_LIST.csproj|solutionrelative:dtos\\createtododto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{07DFA47A-01A0-2195-3975-236C81078583}|TO_DO_LIST.csproj|c:\\users\\obeds\\onedrive\\desktop\\.net\\to_do_list\\to_do_list\\dtos\\updatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{07DFA47A-01A0-2195-3975-236C81078583}|TO_DO_LIST.csproj|solutionrelative:dtos\\updatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{07DFA47A-01A0-2195-3975-236C81078583}|TO_DO_LIST.csproj|c:\\users\\obeds\\onedrive\\desktop\\.net\\to_do_list\\to_do_list\\to_do_list.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{07DFA47A-01A0-2195-3975-236C81078583}|TO_DO_LIST.csproj|solutionrelative:to_do_list.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{07DFA47A-01A0-2195-3975-236C81078583}|TO_DO_LIST.csproj|c:\\users\\obeds\\onedrive\\desktop\\.net\\to_do_list\\to_do_list\\migrations\\20251204043858_migracioninicial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{07DFA47A-01A0-2195-3975-236C81078583}|TO_DO_LIST.csproj|solutionrelative:migrations\\20251204043858_migracioninicial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{07DFA47A-01A0-2195-3975-236C81078583}|TO_DO_LIST.csproj|c:\\users\\obeds\\onedrive\\desktop\\.net\\to_do_list\\to_do_list\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{07DFA47A-01A0-2195-3975-236C81078583}|TO_DO_LIST.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{07DFA47A-01A0-2195-3975-236C81078583}|TO_DO_LIST.csproj|c:\\users\\obeds\\onedrive\\desktop\\.net\\to_do_list\\to_do_list\\dtos\\tododto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{07DFA47A-01A0-2195-3975-236C81078583}|TO_DO_LIST.csproj|solutionrelative:dtos\\tododto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 118,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{fabf9319-47eb-497e-b8f6-d9f73fba5f55}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "App.1.jsx",
+              "DocumentMoniker": "C:\\Users\\obeds\\OneDrive\\Desktop\\.Net\\TO_DO_LIST\\FRONT\\front\\src\\App.1.jsx",
+              "RelativeDocumentMoniker": "..\\FRONT\\front\\src\\App.1.jsx",
+              "ToolTip": "C:\\Users\\obeds\\OneDrive\\Desktop\\.Net\\TO_DO_LIST\\FRONT\\front\\src\\App.1.jsx",
+              "RelativeToolTip": "..\\FRONT\\front\\src\\App.1.jsx",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003663|",
+              "WhenOpened": "2025-12-06T18:10:15.418Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "App.jsx",
+              "DocumentMoniker": "C:\\Users\\obeds\\OneDrive\\Desktop\\.Net\\TO_DO_LIST\\FRONT\\front\\src\\App.jsx",
+              "RelativeDocumentMoniker": "..\\FRONT\\front\\src\\App.jsx",
+              "ToolTip": "C:\\Users\\obeds\\OneDrive\\Desktop\\.Net\\TO_DO_LIST\\FRONT\\front\\src\\App.jsx*",
+              "RelativeToolTip": "..\\FRONT\\front\\src\\App.jsx*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003663|",
+              "WhenOpened": "2025-12-04T14:58:31.931Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "api.js",
+              "DocumentMoniker": "C:\\Users\\obeds\\OneDrive\\Desktop\\.Net\\TO_DO_LIST\\FRONT\\front\\src\\api.js",
+              "RelativeDocumentMoniker": "..\\FRONT\\front\\src\\api.js",
+              "ToolTip": "C:\\Users\\obeds\\OneDrive\\Desktop\\.Net\\TO_DO_LIST\\FRONT\\front\\src\\api.js",
+              "RelativeToolTip": "..\\FRONT\\front\\src\\api.js",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-12-04T06:01:46.73Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "main.jsx",
+              "DocumentMoniker": "C:\\Users\\obeds\\OneDrive\\Desktop\\.Net\\TO_DO_LIST\\FRONT\\front\\src\\main.jsx",
+              "RelativeDocumentMoniker": "..\\FRONT\\front\\src\\main.jsx",
+              "ToolTip": "C:\\Users\\obeds\\OneDrive\\Desktop\\.Net\\TO_DO_LIST\\FRONT\\front\\src\\main.jsx",
+              "RelativeToolTip": "..\\FRONT\\front\\src\\main.jsx",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003663|",
+              "WhenOpened": "2025-12-04T05:59:46.121Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "index.html",
+              "DocumentMoniker": "C:\\Users\\obeds\\OneDrive\\Desktop\\.Net\\TO_DO_LIST\\FRONT\\front\\index.html",
+              "RelativeDocumentMoniker": "..\\FRONT\\front\\index.html",
+              "ToolTip": "C:\\Users\\obeds\\OneDrive\\Desktop\\.Net\\TO_DO_LIST\\FRONT\\front\\index.html",
+              "RelativeToolTip": "..\\FRONT\\front\\index.html",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2025-12-04T05:59:34.302Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "front.esproj",
+              "DocumentMoniker": "C:\\Users\\obeds\\OneDrive\\Desktop\\.Net\\TO_DO_LIST\\FRONT\\front.esproj",
+              "RelativeDocumentMoniker": "..\\FRONT\\front.esproj",
+              "ToolTip": "C:\\Users\\obeds\\OneDrive\\Desktop\\.Net\\TO_DO_LIST\\FRONT\\front.esproj",
+              "RelativeToolTip": "..\\FRONT\\front.esproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-12-04T05:59:23.736Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "C:\\Users\\obeds\\OneDrive\\Desktop\\.Net\\TO_DO_LIST\\TO_DO_LIST\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "appsettings.Development.json",
+              "ToolTip": "C:\\Users\\obeds\\OneDrive\\Desktop\\.Net\\TO_DO_LIST\\TO_DO_LIST\\appsettings.Development.json",
+              "RelativeToolTip": "appsettings.Development.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-04T05:23:03.982Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "TodoController.cs",
+              "DocumentMoniker": "C:\\Users\\obeds\\OneDrive\\Desktop\\.Net\\TO_DO_LIST\\TO_DO_LIST\\Controllers\\TodoController.cs",
+              "RelativeDocumentMoniker": "Controllers\\TodoController.cs",
+              "ToolTip": "C:\\Users\\obeds\\OneDrive\\Desktop\\.Net\\TO_DO_LIST\\TO_DO_LIST\\Controllers\\TodoController.cs",
+              "RelativeToolTip": "Controllers\\TodoController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAE8AAABBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T04:47:05.077Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\obeds\\OneDrive\\Desktop\\.Net\\TO_DO_LIST\\TO_DO_LIST\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "C:\\Users\\obeds\\OneDrive\\Desktop\\.Net\\TO_DO_LIST\\TO_DO_LIST\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-04T04:21:09.833Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\obeds\\OneDrive\\Desktop\\.Net\\TO_DO_LIST\\TO_DO_LIST\\DATA\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "DATA\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\obeds\\OneDrive\\Desktop\\.Net\\TO_DO_LIST\\TO_DO_LIST\\DATA\\AppDbContext.cs",
+              "RelativeToolTip": "DATA\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAwAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T04:11:02.837Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "CreateTodoDTO.cs",
+              "DocumentMoniker": "C:\\Users\\obeds\\OneDrive\\Desktop\\.Net\\TO_DO_LIST\\TO_DO_LIST\\DTOS\\CreateTodoDTO.cs",
+              "RelativeDocumentMoniker": "DTOS\\CreateTodoDTO.cs",
+              "ToolTip": "C:\\Users\\obeds\\OneDrive\\Desktop\\.Net\\TO_DO_LIST\\TO_DO_LIST\\DTOS\\CreateTodoDTO.cs",
+              "RelativeToolTip": "DTOS\\CreateTodoDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T04:08:56.403Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "UpdateDTO.cs",
+              "DocumentMoniker": "C:\\Users\\obeds\\OneDrive\\Desktop\\.Net\\TO_DO_LIST\\TO_DO_LIST\\DTOS\\UpdateDTO.cs",
+              "RelativeDocumentMoniker": "DTOS\\UpdateDTO.cs",
+              "ToolTip": "C:\\Users\\obeds\\OneDrive\\Desktop\\.Net\\TO_DO_LIST\\TO_DO_LIST\\DTOS\\UpdateDTO.cs",
+              "RelativeToolTip": "DTOS\\UpdateDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T04:09:48.419Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "TodoItem.cs",
+              "DocumentMoniker": "C:\\Users\\obeds\\OneDrive\\Desktop\\.Net\\TO_DO_LIST\\TO_DO_LIST\\MODELS\\TodoItem.cs",
+              "RelativeDocumentMoniker": "MODELS\\TodoItem.cs",
+              "ToolTip": "C:\\Users\\obeds\\OneDrive\\Desktop\\.Net\\TO_DO_LIST\\TO_DO_LIST\\MODELS\\TodoItem.cs",
+              "RelativeToolTip": "MODELS\\TodoItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T04:03:12.408Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "TO_DO_LIST.csproj",
+              "DocumentMoniker": "C:\\Users\\obeds\\OneDrive\\Desktop\\.Net\\TO_DO_LIST\\TO_DO_LIST\\TO_DO_LIST.csproj",
+              "RelativeDocumentMoniker": "TO_DO_LIST.csproj",
+              "ToolTip": "C:\\Users\\obeds\\OneDrive\\Desktop\\.Net\\TO_DO_LIST\\TO_DO_LIST\\TO_DO_LIST.csproj",
+              "RelativeToolTip": "TO_DO_LIST.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-12-04T04:12:26.671Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "20251204043858_MigracionInicial.cs",
+              "DocumentMoniker": "C:\\Users\\obeds\\OneDrive\\Desktop\\.Net\\TO_DO_LIST\\TO_DO_LIST\\Migrations\\20251204043858_MigracionInicial.cs",
+              "RelativeDocumentMoniker": "Migrations\\20251204043858_MigracionInicial.cs",
+              "ToolTip": "C:\\Users\\obeds\\OneDrive\\Desktop\\.Net\\TO_DO_LIST\\TO_DO_LIST\\Migrations\\20251204043858_MigracionInicial.cs",
+              "RelativeToolTip": "Migrations\\20251204043858_MigracionInicial.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T04:38:58.375Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\obeds\\OneDrive\\Desktop\\.Net\\TO_DO_LIST\\TO_DO_LIST\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\obeds\\OneDrive\\Desktop\\.Net\\TO_DO_LIST\\TO_DO_LIST\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T04:18:57.329Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "TodoDTO.cs",
+              "DocumentMoniker": "C:\\Users\\obeds\\OneDrive\\Desktop\\.Net\\TO_DO_LIST\\TO_DO_LIST\\DTOS\\TodoDTO.cs",
+              "RelativeDocumentMoniker": "DTOS\\TodoDTO.cs",
+              "ToolTip": "C:\\Users\\obeds\\OneDrive\\Desktop\\.Net\\TO_DO_LIST\\TO_DO_LIST\\DTOS\\TodoDTO.cs",
+              "RelativeToolTip": "DTOS\\TodoDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T04:10:14.008Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
